@@ -27,3 +27,15 @@ nav:
       - Операции: lr3/operations.md
       - Запросы и отчёты: lr3/endpoints.md
       - Вывод: lr3/conclusion.md
+  - ЛР4:
+      - Обзор и запуск: lr4/index.md
+      - Практика 4.2. Vue.js: lr4/practice42.md
+      - Практика 4.3. CORS: lr4/practice43.md
+      - Учётная запись: lr4/account.md
+      - Справочники: lr4/dictionaries.md
+      - Работодатели и вакансии: lr4/employers-vacancies.md
+      - Соискатели: lr4/applicants.md
+      - Заявки: lr4/applications.md
+      - Курсы и пособия: lr4/courses-allowances.md
+      - Отчёты и аналитика: lr4/reports.md
+      - Вывод: lr4/conclusion.md

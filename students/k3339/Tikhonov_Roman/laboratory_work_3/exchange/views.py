@@ -187,10 +187,23 @@ class ActiveAllowancesView(APIView):
 
 class HighEducationVacanciesView(APIView):
     def get(self, request):
+        try:
+            min_salary = int(request.query_params.get("min_salary", "5000"))
+            max_salary = int(request.query_params.get("max_salary", "60000"))
+        except ValueError:
+            return Response(
+                {"detail": "min_salary и max_salary должны быть числами."},
+                status=400,
+            )
+        if min_salary > max_salary:
+            return Response(
+                {"detail": "Нижняя граница диапазона больше верхней."},
+                status=400,
+            )
         count = Vacancy.objects.filter(
             education__level__iexact="высшее",
-            salary_min__gte=5000,
-            salary_max__lte=60000,
+            salary_min__lte=max_salary,
+            salary_max__gte=min_salary,
         ).count()
         return Response({"vacancies_count": count})
 

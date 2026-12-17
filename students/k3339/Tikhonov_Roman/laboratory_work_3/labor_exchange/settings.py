@@ -41,9 +41,11 @@ INSTALLED_APPS = [
     "rest_framework.authtoken",
     "djoser",
     "exchange",
+    "corsheaders",
 ]
 
 MIDDLEWARE = [
+    "corsheaders.middleware.CorsMiddleware",
     "django.middleware.security.SecurityMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
@@ -81,7 +83,7 @@ DATABASES = {
         "ENGINE": "django.db.backends.postgresql",
         "NAME": "lab3_labor_exchange",
         "USER": "lab3__db_user",
-        "PASSWORD": "",
+        "PASSWORD": "lab3_db_pswrd",
         "HOST": "127.0.0.1",
         "PORT": "5432",
     }
@@ -132,3 +134,7 @@ STATIC_URL = "static/"
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+]
