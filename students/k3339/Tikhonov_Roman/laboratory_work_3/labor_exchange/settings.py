@@ -83,7 +83,7 @@ DATABASES = {
         "ENGINE": "django.db.backends.postgresql",
         "NAME": "lab3_labor_exchange",
         "USER": "lab3__db_user",
-        "PASSWORD": "lab3_db_pswrd",
+        "PASSWORD": "",
         "HOST": "127.0.0.1",
         "PORT": "5432",
     }
